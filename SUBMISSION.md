@@ -8,9 +8,9 @@
 
 | Item | URL |
 | --- | --- |
-| **Live URL** | *[Placeholder for Vercel URL]* |
-| **Repository** | *[Placeholder for GitHub URL]* |
-| **Video walkthrough** | *[Placeholder for Loom URL]* |
+| **Live URL** | *https://ajaia-doc-editor-nu.vercel.app* |
+| **Repository** | *https://github.com/payalattri9702-max/ajaia-doc-editor* |
+| **Video walkthrough** | *https://drive.google.com/file/d/1pWlleW1Sz1rNB35cbe-HzMYTkXDR68OE/view?usp=sharing* |
 
 ## Deliverables inventory
 
