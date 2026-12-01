@@ -129,4 +129,3 @@ tests/
 
 - [`ARCHITECTURE.md`](./ARCHITECTURE.md) — system design, sharing model, tradeoffs
 - [`AI_WORKFLOW.md`](./AI_WORKFLOW.md) — how Cursor / Composer was used
-- [`SUBMISSION.md`](./SUBMISSION.md) — assessment submission inventory
