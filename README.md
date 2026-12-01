@@ -1,4 +1,4 @@
-# Ajaia Docs
+# Collabortive Docs
 
 A lightweight, AI-native Google Docs–style editor built with Next.js App Router. Reviewers can switch between three mock users (Alice, Bob, Charlie), create and edit rich-text documents, share them with role-based permissions, upload files, export content, leave comments, and receive share notifications.
 
