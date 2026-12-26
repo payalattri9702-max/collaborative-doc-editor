@@ -1,4 +1,4 @@
-# Collabortive Docs
+# Collaborative Docs
 
 A lightweight, AI-native Google Docs–style editor built with Next.js App Router. Reviewers can switch between three mock users (Alice, Bob, Charlie), create and edit rich-text documents, share them with role-based permissions, upload files, export content, leave comments, and receive share notifications.
 
@@ -124,8 +124,3 @@ tests/
   sharing.test.ts
   file-parser.test.ts
 ```
-
-## Documentation
-
-- [`ARCHITECTURE.md`](./ARCHITECTURE.md) — system design, sharing model, tradeoffs
-- [`AI_WORKFLOW.md`](./AI_WORKFLOW.md) — how Cursor / Composer was used
